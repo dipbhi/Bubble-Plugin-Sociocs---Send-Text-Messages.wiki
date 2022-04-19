@@ -25,7 +25,7 @@
 ### Bubble Editor - Workflow tab/page
 
 1. Add a new action at the step where you would like to send a message to the user.
-1. This is an optional step. You can save certain information (e.g. order details) in Sociocs before a message is sent to a user/customer. This info could be useful when user/customer replies with questions. Your user/customer doesn't see or receive it. In Sociocs Inbox, this info shows as an incoming message from the user. You can skip to next step if you do not wish to save any details.
+1. **This is an optional step.** You can save certain information (e.g. order details) in Sociocs before a message is sent to a user/customer. This info could be useful when user/customer replies with questions. Your user/customer doesn't see or receive it. In Sociocs Inbox, this info shows as an incoming message from the user. You can skip to next step if you do not wish to save any details.
     1. In the action popup, select "Save Sociocs Incoming". 
 
         ![image](https://user-images.githubusercontent.com/12301512/164000781-f074ecf0-314f-4e00-a1e9-37e03f51d15d.png)
@@ -41,7 +41,7 @@
     1. Enter the "To" (required), "Name" (optional) and "Text" (required) fields to use in all the actions or set them to use dynamic values.
     ![image](https://user-images.githubusercontent.com/12301512/164008778-281afaa6-917a-49bb-a5ca-d6ce3c372708.png)
 
-    1. You can also send images or a file to the user. If you will be using values from the database for this, ensure that either the "Data type" is publicly accessible, OR under "Privacy" tab, "Everyone else" has access to "Find this in searches" and image and/or file field.
+    1. You can also send images or a file to the user. If you will be using values from the database, ensure that either the "Data type" is publicly accessible, OR under "Privacy" tab, "Everyone else" has access to "Find this in searches" and image and/or file field.
         1. To send one image, enter "Image URL" or set it to use a dynamic URL value.
         1. To send multiple images, set "Image URLs" to use a dynamic URL values.
         1. To send a file, enter "File URL" or set it to use a dynamic URL value. Support for file types in the SMS/MMS clients is very limited, so all your recipients may not be able to see/open the received file.
