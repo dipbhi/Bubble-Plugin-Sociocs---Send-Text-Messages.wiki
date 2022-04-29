@@ -47,4 +47,4 @@
         1. To send a file, enter "File URL" or set it to use a dynamic URL value. Support for file types in the SMS/MMS clients is very limited, so all your recipients may not be able to see/open the received file.
         ![image](https://user-images.githubusercontent.com/12301512/164025420-907402bd-61dd-4fdd-89bc-9ae5f9a75daa.png)
 
-*That's it, you are all set to send messages to you users!*
+That's it, you are all set to send messages to you users! Customer replies can be seen and replied-to from https://app.sociocs.com or [mobile app](https://mobileapps.page.link/sociocs). **Don't forget to enable browser and mobile app notifications, so that you can reply to your users/customers right away.**
